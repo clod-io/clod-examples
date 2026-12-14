@@ -1,0 +1,13 @@
+{
+  "name": "clod-examples-js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node quickstart.mjs",
+    "stream": "node stream.mjs"
+  },
+  "dependencies": {
+    "openai": "^4.67.0",
+    "dotenv": "^16.4.0"
+  }
+}

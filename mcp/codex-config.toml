@@ -1,0 +1,5 @@
+# ~/.codex/config.toml  (API-key variant, from https://api.clod.io/llms.txt)
+# OAuth variant instead: codex mcp add clod --url https://api.clod.io/mcp && codex mcp login clod
+[mcp_servers.clod]
+url = "https://api.clod.io/mcp"
+bearer_token_env_var = "CLOD_API_KEY"
