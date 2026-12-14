@@ -41,6 +41,7 @@ claude mcp add --transport http clod https://api.clod.io/mcp     # then /mcp > A
 codex mcp add clod --url https://api.clod.io/mcp && codex mcp login clod
 ~~~
 See [mcp/README.md](mcp/README.md) for Claude Desktop, Cursor and API-key setups.
+`mcp.json` at the root works with Cursor (OAuth sign-in, no key needed; see [mcp/README.md](mcp/README.md) for the API key variant).
 
 ## Errors
 OpenAI shape: `{"error":{"message","type","code","param"}}`. 401 bad key · 402 no balance (`insufficient_quota`) or $0 sandbox key (`budget_exceeded`) · 403 key budget used up or missing permission · 429 rate limit (see `Retry-After`).
